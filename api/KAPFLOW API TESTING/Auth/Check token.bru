@@ -1,0 +1,35 @@
+meta {
+  name: Check token
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/auth/checktoken
+  body: json
+  auth: bearer
+}
+
+headers {
+  : 
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "email":"red@is.life",
+      "password":"pass"
+  }
+}
+
+docs {
+  All fields are required
+  + for non kapmasters users, accountid is required in headers
+  
+  
+  
+  
+}

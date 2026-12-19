@@ -1,0 +1,79 @@
+.kapGenerateContent {
+    border: 1px solid #f4f4f4;
+    border-radius: 8px;
+    padding: 50px 40px;
+}
+
+.titleContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titleContent h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.titleList {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.messageKap {
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 13px;
+}
+
+.messageKap p {
+    margin: 3px;
+}
+
+.headerList {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 3fr 2fr 2fr 2fr;
+    justify-items: center;
+    background-color: #E9E9E9;
+    border-radius: 6px;
+    color: #A1A5B7;
+    height: 45px;
+}
+
+.gridContainer {
+    display: grid;
+    grid-template-columns: 3fr 2fr 2fr 2fr;
+    gap: 20px;
+    justify-items: center;
+    padding: 5px;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.action{
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+}
+
+.action button{
+    all: initial;
+    padding-right: 10px;
+    cursor: pointer;
+}
+
+.action button.delBtn{
+    color: #7E8299;
+    font-family: sans-serif;
+    height: 20px;
+}
+
+.action button.delBtn:hover {
+    color: var(--darkGrey)
+}

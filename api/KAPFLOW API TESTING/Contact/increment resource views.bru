@@ -1,0 +1,19 @@
+meta {
+  name: increment resource views
+  type: http
+  seq: 7
+}
+
+put {
+  url: {{baseUrl}}/contact/658ea1acbb0050fe945f6594/increment-resource-views
+  body: none
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}

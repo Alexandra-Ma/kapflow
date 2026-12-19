@@ -1,0 +1,128 @@
+.pageContainer {
+    display:flex;
+    flex-flow: row wrap;
+    height: 100vh;
+    overflow-y: scroll;
+}
+
+.sidebar {
+    height: 100vh;
+    min-width: fit-content;
+    overflow: hidden;
+    position: relative;
+    flex-basis: 20vw;
+}
+
+.closeBtn {
+    color: #E1E3EA;
+    font-size: 25px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    background: none;
+    border: none;
+    padding: 1rem;
+    cursor: pointer;
+    outline: none;
+}
+
+.sidebarOpen {
+    flex-basis: 100vw;
+}
+
+.sidebarClosed {
+    flex-basis: 0vw;
+    height: 0vh;
+} 
+
+.main {
+    flex-grow: 1;
+    position: relative;
+    box-sizing: border-box;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.header {
+    background-color: var(--white);
+    height: 120px;
+    width: 100vw;
+    position: fixed;
+    z-index: 800;
+}
+
+.content {
+    background-color: #fefefe;
+    top:120px;
+    position: relative;
+    box-sizing: border-box;
+    min-height: calc(100% - 120px);
+    width: 100vw;
+}
+
+.burger {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 70px;
+    height: 0;
+    z-index: 1001;
+}
+
+.burger button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.burgerIcon {
+    width: 30px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1001;
+}
+
+.bar {
+    border: solid 1px #fefefe;
+    width: 100%;
+    background-color: #fefefe;
+    margin: 3px 0;
+}
+
+
+@media (min-width: 768px) {
+    .pageContainer {
+        flex-flow: row nowrap;
+        overflow-y: hidden;
+    }
+    .sidebar {
+        flex-basis: 20vw;
+        /* min-width: fit-content; */
+        border-right: solid 1px #E1E3EA;
+    }
+    .sidebarOpen, .sidebarClosed {
+        height: 100vh;
+    }
+
+    .closeBtn, .burger {
+        display: none;
+    }
+
+    .content {
+        width: 80vw;
+    }
+
+    .header {
+        width: 80vw;
+    }
+
+
+}
+
+

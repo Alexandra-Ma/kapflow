@@ -1,0 +1,19 @@
+meta {
+  name: source infos
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/stripe/source
+  body: none
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}

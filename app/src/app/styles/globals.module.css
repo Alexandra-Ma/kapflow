@@ -1,0 +1,104 @@
+.buttonDefault {
+    background-color: var(--black);
+    color: var(--white);
+    cursor: pointer;
+    width: 100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 14px;
+    border-style: none;
+    padding: 8px 15px;
+}
+
+.buttonDefault:hover,
+.buttonDefault:active {
+    background-color: var(--darkGrey);
+}
+
+.buttonSecondary {
+    background-color: var(--lightGrey);
+    color: var(--darkGrey);
+
+    cursor: pointer;
+    width: 100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 14px;
+    border-style: none;
+    padding: 8px 15px;
+}
+
+.buttonSecondary:hover,
+.buttonSecondary:active {
+    background-color: var(--mediumGrey);
+    color: var(--lightGrey);
+}
+
+.buttonDisabled {
+    background-color: var(--lightGrey);
+    color: var(--grey);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 14px;
+    border-style: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.input {
+    height: 41px;
+    border: solid 1px #E1E3EA;
+    box-sizing: border-box;
+    border-radius: 6px;
+    width: 100%;
+    padding-left: 20px;
+}
+
+.input::placeholder {
+    color: var(--mediumGrey);
+    font-size: clamp(10px, 1.2vw, 12px);
+}
+
+
+.btnCancel {
+    background-color: var(--danger);
+    color: var(--white);
+    cursor: pointer;
+    width: 100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 14px;
+    border-style: none;
+    padding: 8px 15px;
+}
+
+.btnInfo {
+    background-color: var(--infoColor);
+    color: var(--white);
+    cursor: pointer;
+    width: 100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 14px;
+    border-style: none;
+    padding: 8px 15px;
+}
+
+.flex {
+    display: flex;
+}

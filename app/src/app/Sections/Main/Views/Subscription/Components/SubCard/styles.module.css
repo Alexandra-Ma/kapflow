@@ -1,0 +1,179 @@
+
+.containerCards{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #F9F9F9;
+    border-radius: 8px;
+    padding: 30px; 
+    flex: 0 1 clamp(500px, 30%, 800px);
+}
+
+.containerHeaderCards{
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.header h4{
+    display: flex;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #181c32;
+}
+
+.header p, .containerHeaderCards > span{
+    font-size: 14px;
+    color: #b5b5c3;
+    margin:auto;
+    text-align: center;
+    width: 80%;
+}
+.header p {
+    line-height: 20px;
+    width: 60%;
+}
+
+.header span {
+    background-color: #181C32;
+    border-radius: 5px;
+    color: #fefefe;
+    font-family: 'Roboto', sans-serif;
+    font-size: 11px;
+    opacity: .8;
+    padding: 5px 8px;
+}
+
+.subscription{
+    align-items: baseline;
+    display: flex;
+}
+
+.subscription span.price{
+    font-size: 50px;
+    color: #181c32;
+}
+
+.subscription span.small{
+    font-size: 12px;
+    color: #181c32;
+    opacity: 0.5;
+}
+
+.listingCards ul{
+    list-style-type: none;
+    padding:0;
+}
+
+.listingCards ul li{
+    padding: 10px 20px;
+}
+
+.optionNone{
+    color: #B5B5C3;
+}
+
+.blackText{
+    color: #1e1e1E;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+}
+
+.btn button{
+    background-color: #181c32;
+    color: #efefef;
+}
+
+.fakeBtn {
+    background: #F4F4F4 ;
+    color: #1E1E1E;
+    align-items: center;
+    display: flex;
+    height: 45px;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 10px 0 0 0;
+    border-style: none;
+    padding:8px 45px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.trigger {
+    display: flex;
+    align-items: center;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+    border: solid 1px var(--darkGrey);
+    background-color: var(--white);
+    
+    border-radius: 5px;
+}
+
+.options {
+    position: absolute;
+    top: 100%;
+    left:0;
+    width: 100%;
+
+    background-color: var(--white);
+    padding: 10px 0;
+    border: solid 1px var(--mediumGrey);
+    border-radius: 5px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.trigger, .options > div {
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.options > div:hover {
+    background-color: var(--lightGrey);
+
+}
+
+.arrow {
+    transition: all .4s ease;
+}
+
+.arrowUp {
+    transform: rotate(180deg);
+}
+
+.arrowDown {
+    transform: rotate(0deg);
+}
+
+.fakeTrigger {
+    padding: 5px 10px;
+    border: solid 1px var(--darkGrey);
+    background-color: var(--white);
+    border-radius: 5px;
+}
+
+

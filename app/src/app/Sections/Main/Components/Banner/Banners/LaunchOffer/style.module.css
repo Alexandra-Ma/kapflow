@@ -1,0 +1,30 @@
+.banner {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.rocketIcons img{
+  width: 25px;
+}
+
+.textContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 10px
+}
+
+.textContainer h5 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.textContainer p{
+  font-size: 13px;
+}
+
+.textContainer span {
+  font-weight: bold;
+}
+
+

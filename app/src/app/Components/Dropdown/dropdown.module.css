@@ -1,0 +1,60 @@
+.dropdown {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    cursor: pointer;
+
+    --animationDuration: 0.5s;
+}
+.trigger {
+    border: solid 1px var(--darkGrey);
+    border-radius: 6px;
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.trigger img {
+    transition: transform var(--animationDuration) ease;
+}
+.arrowUp {
+    transform: rotate(-180deg);
+}
+
+.children {
+    animation: drop var(--animationDuration) ease-in-out forwards;
+    background-color: var(--white);
+    border: solid 1px var(--grey);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    left: 0;
+    max-height: 0;
+    overflow: hidden;
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    z-index: 1;
+}
+
+.tag {
+    position: absolute;
+    transform: translate(10px, -60%);
+    background-color: white;
+    color: var(--darkGrey);
+    padding: 2px 6px;
+    font-size: 12px;
+    z-index: 11;
+}
+
+@keyframes drop {
+    0% {
+        max-height: 0;
+    }
+    100% {
+        max-height: 100vh;
+    }
+}

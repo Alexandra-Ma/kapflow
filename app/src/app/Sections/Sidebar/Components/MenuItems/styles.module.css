@@ -1,0 +1,26 @@
+.title {
+    color: #A1A5B7;
+    padding: 10px;
+}
+
+
+.containerBtn {
+    border-radius: 8px;
+    color: #7E8299;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 15px;
+    padding: 10px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.containerBtn:hover, .active {
+    background-color: #F4F4F4;
+    color: #1E1E1E;
+}
+
+.containerBtn img {
+    width: 20px;
+}
+

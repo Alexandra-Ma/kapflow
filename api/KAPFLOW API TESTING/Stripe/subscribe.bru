@@ -1,0 +1,23 @@
+meta {
+  name: subscribe
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{local}}/subscription/subscribe/66d97776bdfac1ac68362425?variation=66d97776bdfac1ac6836241a
+  body: none
+  auth: bearer
+}
+
+query {
+  variation: 66d97776bdfac1ac6836241a
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}

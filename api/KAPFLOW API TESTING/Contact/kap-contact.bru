@@ -1,0 +1,30 @@
+meta {
+  name: kap-contact
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/contact/kap-contact
+  body: json
+  auth: bearer
+}
+
+headers {
+  ~accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: 
+}
+
+body:json {
+  {
+      "firstname":"test",
+      "lastname":"alex",
+      "phone":"{{process.env.TEST_PHONE}}",
+      "email":"alex@test.zappier",
+      "kap":"65c09459172c40d3b86e72a3",
+      "account":"{{accountid}}"
+  }
+}

@@ -1,0 +1,19 @@
+meta {
+  name: tax
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/stripe/taxt
+  body: none
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}

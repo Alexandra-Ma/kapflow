@@ -1,0 +1,77 @@
+.leadsGenerateContent {
+    border: 1px solid #f4f4f4;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.titleContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titleContent h2 {
+    font-weight: 600;
+    font-size: 22px;
+    margin: 0;
+}
+
+.row {
+    align-items: center;
+    display: flex;
+    padding: 15px 0;
+
+}
+
+.col {
+    flex:1;
+    font-size: 14px;
+    padding: 0 10px 0 10px;
+}
+
+.messageKap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.messageKap p {
+    margin-bottom: 0px; 
+
+}
+.headerList {
+    margin-top: 20px;
+    background-color: #F9F9F9;
+    border-radius: 6px;
+    color: #A1A5B7;
+    font-weight: 600;
+    padding: 15px 0;;
+}
+
+.btn{
+    width: 100px;
+}
+
+.filters {
+    display: flex;
+    padding: 20px 0;
+}
+
+.filter {
+    align-items: stretch;
+    display: flex;
+    flex-direction: column;
+    flex: 0 1 30%;
+}
+
+.dropdownLine {
+    border-bottom: solid 1px var(--grey);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+.active, .dropdownLine:hover {
+    background-color: var(--grey);
+}

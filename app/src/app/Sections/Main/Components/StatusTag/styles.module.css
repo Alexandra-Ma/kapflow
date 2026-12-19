@@ -1,0 +1,27 @@
+.tag {
+  border-radius: 8px;
+  display:inline-block;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.info {
+  background-color: #E5F9F9;
+  color: #1DBFBD;
+}
+
+.success {
+  background-color: #E5F9E5;
+  color: #1DBF1D;
+}
+
+.warning {
+  background-color: #FFF4E5;
+  color: #FFA500;
+}
+
+.danger {
+  background-color: #FEEFEF;
+  color: #FF5C5C;
+}

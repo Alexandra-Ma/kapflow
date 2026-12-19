@@ -1,0 +1,23 @@
+meta {
+  name: Get one by id
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/user/65719117fc48d4a3a4d62e1d
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  For non kapmasters users, require the accountid in headers
+}

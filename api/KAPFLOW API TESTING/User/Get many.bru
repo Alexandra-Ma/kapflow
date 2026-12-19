@@ -1,0 +1,24 @@
+meta {
+  name: Get many
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/user
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  For non kapmasters users, require the accountid in headers
+  Accepts query parameters email, firstname, lastname
+}

@@ -1,0 +1,32 @@
+meta {
+  name: create customer
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/stripe/create-customer
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "invoicingName": "cmoi",
+      "address": "adresse",
+      "postalCode": "66000",
+      "city": "Perpi",
+      "country": "FR",
+      "phone": "09876543446",
+      "vatNumber": "1234567890",
+      "source": "src_1OQ9k3F3XRiCmerKXXcTvWQ9"
+  }
+}

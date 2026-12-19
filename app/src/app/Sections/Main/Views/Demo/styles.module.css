@@ -1,0 +1,22 @@
+.button {
+    display: flex;
+    justify-content: flex-end;
+    background: #F9F9F9;
+    height: 95px;
+    border-bottom: 2px solid #e1e3ea;
+    align-items: center;
+    padding-right: 40px;
+}
+
+.button button{
+    display: flex;
+    background: #F9F9F9;
+    height: 50px;
+    align-items: center;
+}
+
+.bannersContent{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}

@@ -1,0 +1,27 @@
+meta {
+  name: send mail
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/mail
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "recipient":"{{process.env.TEST_USER_EMAIL}}",
+    "subject":"nouveau mail",
+    "text":"bonjour alex !"
+  }
+}

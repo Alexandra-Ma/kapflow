@@ -1,0 +1,28 @@
+meta {
+  name: Login
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "email":"{{process.env.TEST_USER_EMAIL}}",
+      "password":"{{process.env.TEST_USER_PASSWORD}}"
+  }
+}
+
+docs {
+  body example :
+  {
+      "email":"red@is.life",
+      "password":"pass"
+  }
+  
+  All fields are required
+}

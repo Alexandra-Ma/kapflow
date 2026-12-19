@@ -1,0 +1,30 @@
+.banners{
+  display: flex;
+  align-items: stretch;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.info {
+  background-color: var(--infoBg);
+  border: 1px solid var(--infoColor);
+  color: var(--infoColor);
+}
+
+.warning {
+  background-color: var(--warningBg);
+  border: 1px solid var(--warningColor);
+  color: var(--warningColor);
+}
+
+.success {
+  background-color: var(--successBg);
+  border: 1px solid var(--successColor);
+  color: var(--successColor);
+}
+
+.danger {
+  background-color: var(--dangerBg);
+  border: 1px solid var(--dangerColor);
+  color: var(--dangerColor);
+}

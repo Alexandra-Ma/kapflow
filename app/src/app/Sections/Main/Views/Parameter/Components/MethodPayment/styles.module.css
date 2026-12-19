@@ -1,0 +1,60 @@
+.container{
+    padding: 25px 20px;
+    border: 1px solid #F4F4F4;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+.headerCard h5{
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.cardInfosContainer {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+.cardInfos {
+    border: solid 1px #F4F4F4;
+    border-radius:8px;
+    display: flex;
+    flex-flow: row wrap;
+    padding: 20px;
+    width: 100%;
+    height: 100%;;
+}
+
+.card {
+    flex-basis: 50%;
+    margin:auto;
+    text-align: center;
+}
+
+    .noCard {
+        padding: 0 5px;
+    }
+
+.cardActionsBtn {
+    display: flex;
+    flex-grow:1;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    
+}
+
+.cardActionsBtn .btn {
+    flex-grow: 1;
+}
+
+.formContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+

@@ -1,0 +1,69 @@
+.etapsItems {
+    display: flex;
+    padding-bottom: 20px;
+    gap: 40px;
+}
+
+.containerItems {
+    display: flex;
+}
+
+.button {
+    background: #F9F9F9;
+    color: #1E1E1E;
+    border-radius: 9px;
+    display: flex;
+    justify-content: center;
+    border: none;
+    padding: 0;
+    font: inherit;
+    outline: none;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+}
+
+.active {
+    background-color: #000;
+    color: #fff;
+}
+
+.etape p {
+    color: #7E8299;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.titleEtape p {
+    color: #B5B5C3;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 2px;
+    margin-bottom: 0;
+}
+
+.titleEtape {
+    display: flex;
+    flex-direction: column;
+    padding-top: 5px;
+    padding-left: 20px;
+}
+
+.activeText {
+    color: #1E1E1E;
+}
+
+.stepNumberTitle p {
+    color: #7e8299;
+    font-weight: 600;
+}
+
+.stepNumberTitleActive p {
+    color: #3f4254;
+    font-weight: 600;
+}
+
+.step p {
+    font-weight: 400;
+}

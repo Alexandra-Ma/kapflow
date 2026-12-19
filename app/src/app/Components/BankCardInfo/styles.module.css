@@ -1,0 +1,35 @@
+.BankCardInfos {
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    justify-content: flex-start;
+}
+
+div.ownerName {
+    color: #3F4254;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.card {
+    display: flex;
+    column-gap: 10px;
+}
+
+.cardInfos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:10px;
+}
+
+.cardNumber {
+    color: #1E1E1E;
+    font-size: 16px;
+}
+
+.cardExpDate {
+    color:#B5B5C3;
+    font-size: 14px;
+}

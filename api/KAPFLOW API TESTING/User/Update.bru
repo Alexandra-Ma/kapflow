@@ -1,0 +1,35 @@
+meta {
+  name: Update
+  type: http
+  seq: 2
+}
+
+put {
+  url: {{baseUrl}}/user
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: 
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "email":"alex@mail.fr",
+      "password":"pass",
+      "firstname":"ali",
+      "lastname":"lkjhg",
+      "phone":"P098°09",
+      "roles":['user','admin']
+  }
+}
+
+docs {
+  For non kapmasters users, require the accountid in headers
+  
+}

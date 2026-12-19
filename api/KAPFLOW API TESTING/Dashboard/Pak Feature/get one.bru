@@ -1,0 +1,15 @@
+meta {
+  name: get one
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/dashboard/pakfeature/
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

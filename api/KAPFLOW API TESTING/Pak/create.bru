@@ -1,0 +1,30 @@
+meta {
+  name: create
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/pak
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "name":"Premium",
+    "price":500,
+    "maxContacts":10,
+    "maxKaps":3,
+    "contactPrice":7,
+    "isPublished":true
+  }
+}

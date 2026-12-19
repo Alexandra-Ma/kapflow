@@ -1,0 +1,57 @@
+.container, .content, .content form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.container {
+    height: 100vh;
+    align-items: center;
+}
+
+.content {
+    padding: 50px;
+    border-radius: 6px;
+}
+
+.content, .content form {
+    gap: 20px;
+    width: clamp(300px, 100%, 800px);
+    background-color: var(--white);
+}
+
+.content svg, .content img {
+    align-self: center;
+}
+
+.info, .info a {
+    color: var(--mediumGrey);
+    
+}
+
+.info a, .email {
+    font-weight: 600;
+}
+
+.passwordDirectives {
+    color: var(--darkGrey);
+    text-align: start;
+}
+
+.passwordDirectives p {
+    padding : 10px 0;
+}
+
+.passwordDirectives li {
+    padding: 1px 0;
+}
+
+.passwordDirectives span {
+    padding: 0 5px;
+}
+
+.error {
+    color: var(--dangerColor);
+}

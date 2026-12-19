@@ -1,0 +1,140 @@
+.addFlash {
+  position: fixed;
+  width: clamp(300px, 50vw, 600px);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: stretch;
+  z-index: 100;
+  top:-100px;
+  margin:auto;
+  left:0;right: 0;
+  height: fit-content;
+  min-height: 70px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.left, .right {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.left {
+  flex: 0 0 100px;
+  color:#fefefe;
+}
+.rigth {
+  background-color: #fefefe;
+  flex: 1 1 auto;
+}
+
+.danger {
+  border: solid 1px var(--dangerColor)
+}
+  .danger .left {
+    background-color: var(--dangerColor);
+  }
+  .danger .right {
+    color: var(--dangerColor);
+  }
+
+.success {
+  border: solid 1px var(--successColor)
+}
+  .success .left {
+    background-color: var(--successColor);
+  }
+  .success .right {
+    color: var(--successColor);
+  }
+
+.info {
+  border: solid 1px var(--infoColor)
+}
+  .info .left {
+    background-color: var(--infoColor);
+  }
+  .info .right {
+    color: var(--infoColor);
+  }
+
+
+.warning {
+  border: solid 1px var(--warningColor);
+}
+  .warning .left {
+    background-color: var(--warningColor);
+  }
+  .warning .right {
+    color: var(--warningColor);
+  }
+
+.fade-in-out {
+  animation: fade-in-out 3s forwards;
+}
+
+.fade-in {
+  animation: fade-in 3s forwards;
+}
+
+.fade-out {
+  animation: fade-out 1s forwards;
+}
+
+.closeBtn {
+  position: absolute;
+  top:50%;
+  transform: translateY(-50%);
+  right: 10px;
+  cursor: pointer;
+  border:none;
+  background-color: transparent;
+  color:var(--grey)
+}
+
+.closeBtn:hover {
+  color:var(--greyDark)
+}
+  
+@keyframes fade-in-out {
+  0% {
+    top: -100%;
+  }
+  5% {
+    top: -100%;
+  }
+  10% {
+    top: 20px;
+  }
+  90% {
+    top: 20px;
+  }
+  100% {
+    top: -100%;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    top: -100%;
+  }
+  20% {
+    top:20px;
+  }
+  100% {
+    top:20px;
+  }
+}
+
+@keyframes fade-out {
+  0% {
+    top:20px;
+  }
+  20% {
+    top:20px;
+  }
+  100% {
+    top: -100%;
+  }
+}

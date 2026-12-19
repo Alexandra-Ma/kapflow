@@ -1,0 +1,138 @@
+.container {
+    border: 1px solid #F4F4F4;
+    padding: 25px 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+}
+
+.inactiveSub {
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    justify-content: center;
+    height: 100%;
+}
+
+.headerProfil{
+    display: flex;
+    justify-content: space-between;
+}
+
+.pakname{
+    font-size: 22px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap:5px;
+}
+
+.ttc {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--grey);
+}
+
+.progressBars {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.progressGroup {
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+
+
+.progressDescription{
+    display: flex;
+    justify-content: space-between;
+    color: #3F4254;
+}
+
+.progressDescription p{
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 2px;
+    padding: 0 5px;
+}
+
+.containerBtn{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btnCancel, .btnUpgrade{
+    flex: 0 0 clamp(80px, 200px, 100%)
+}
+
+
+.modal {
+    position: fixed;
+    top:0;left:0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.5);
+    color:var(--darkGrey);
+    z-index: 900;
+}
+
+.modalContent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fefefe;
+    width: 100%;
+    height: fit-content;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding:20px 0;
+}
+
+.modalHeader {
+    padding:20px;
+    border-bottom: 1px solid var(--grey);
+    font-size: 30px;
+}
+
+.modalBody {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.modalFooter {
+    padding: 20px;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.modalFooter > div {
+    flex-grow:1
+}
+
+@media (min-width: 768px) {
+    .modalContent {
+        width: 80%;
+    }
+}
+
+@media (min-width: 992px) {
+    .modalContent {
+        width: 50%;
+    }
+}

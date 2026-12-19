@@ -1,0 +1,24 @@
+{{!< main}}
+<div style="padding-top: 30px;text-align: center;">
+    Votre abonnement est terminé.
+</div>
+
+{{#if regulContacts}}
+<div style="padding-top: 30px;text-align: center;">
+    Une régularisation a été effectuée pour les contacts non facturés suite à votre demande de résiliation.
+    Vous pouvez consulter votre facture sur <a href="{{invoiceUrl}}">ce lien</a>.
+</div>
+{{else}}
+<div style="padding-top: 30px;text-align: center;">
+    Vous conservez l'accès à votre compte et à vos factures mais l'ensemble des fonctionnalités liées à votre abonnement est désormais désactivé.
+</div>
+{{/if}}
+
+<div style="padding-top: 30px;text-align: center;">
+    Si vous souhaitez réactiver la création de contacts, rendez-vous sur votre <a href="{{dashboardLink}}">espace Kapflow</a>.
+    <p>A bientôt !</p>
+</div>
+
+<div style="padding-top: 30px;text-align: center;">
+    L'équipe Kapflow.
+</div>

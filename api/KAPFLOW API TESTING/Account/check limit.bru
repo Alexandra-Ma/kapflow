@@ -1,0 +1,19 @@
+meta {
+  name: check limit
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/account/check-limit/kap/6581994263f6a3e0c62a3e18
+  body: none
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}

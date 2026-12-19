@@ -1,0 +1,133 @@
+.addFlash {
+    position: fixed;
+    width: clamp(300px, 50vw, 600px);
+    z-index: 2000;
+    top:-100px;
+    margin:auto;
+    left:0;right: 0;
+    height: fit-content;
+    min-height: 70px;
+    border-radius: 8px;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .textContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .textContainer h5 {
+    font-weight: 600;
+  }
+
+  .danger {
+    background-color: var(--dangerBg);
+    color: var(--dangerColor);
+    border: solid 1px var(--dangerColor);
+  }
+
+  .success {
+    background-color: var(--successBg);
+    color: var(--successColor);
+    border: solid 1px var(--successColor);
+  }
+
+  .info {
+    background-color: var(--infoBg);
+    color: var(--infoColor);
+    border: solid 1px var(--infoColor);
+  }
+
+  .warning {
+    background-color: var(--warningBg);
+    color: var(--warningColor);
+    border: solid 1px var(--warningColor);
+  }
+  
+
+
+
+  /**
+  *
+  * ANIMATIONS
+  * 
+  **/
+
+
+  .fade-in-out {
+    animation: fade-in-out 3s forwards;
+  }
+  
+  .fade-in {
+    animation: fade-in 3s forwards;
+  }
+  
+  .fade-out {
+    animation: fade-out 1s forwards;
+  }
+  
+  .closeBtn {
+    position: absolute;
+    top:50%;
+    transform: translateY(-50%);
+    right: 10px;
+    cursor: pointer;
+    border:none;
+    background-color: transparent;
+    color:var(--grey)
+  }
+  
+  .closeBtn:hover {
+    color:var(--greyDark)
+  }
+    
+  @keyframes fade-in-out {
+    0% {
+      top: -100%;
+    }
+    5% {
+      top: -100%;
+    }
+    10% {
+      top: 20px;
+    }
+    90% {
+      top: 20px;
+    }
+    100% {
+      top: -100%;
+    }
+  }
+  
+  @keyframes fade-in {
+    0% {
+      top: -100%;
+    }
+    20% {
+      top:20px;
+    }
+    100% {
+      top:20px;
+    }
+  }
+  
+  @keyframes fade-out {
+    0% {
+      top:20px;
+    }
+    20% {
+      top:20px;
+    }
+    100% {
+      top: -100%;
+    }
+  }
+  

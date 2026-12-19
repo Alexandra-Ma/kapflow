@@ -1,0 +1,20 @@
+meta {
+  name: test
+  type: http
+  seq: 1
+}
+
+post {
+  url: https://www.spot-hit.fr/api/envoyer/sms
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "key":"{{process.env.SPOT_HIT_API_KEY}}",
+    "destinataires":"{{process.env.TEST_PHONE}}",
+    "message":"test",
+    "expediteur":"MOI"
+  }
+}

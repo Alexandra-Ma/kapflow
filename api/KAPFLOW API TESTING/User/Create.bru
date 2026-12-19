@@ -1,0 +1,30 @@
+meta {
+  name: Create
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/user
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: 
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "email":"dodo@mail.fr",
+      "password":"pass",
+      "firstname":"ali",
+      "lastname":"lkjhg",
+      "phone":"P098°09",
+      "roles":['user','admin','kapmaster']
+  }
+}

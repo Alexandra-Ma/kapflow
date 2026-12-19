@@ -1,0 +1,15 @@
+meta {
+  name: get all
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/dashboard/contact
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

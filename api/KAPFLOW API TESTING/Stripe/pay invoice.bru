@@ -1,0 +1,25 @@
+meta {
+  name: pay invoice
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/stripe/pay-invoice
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "invoiceId":"in_1OScmOF3XRiCmerKO5kE9CPf"
+  }
+}

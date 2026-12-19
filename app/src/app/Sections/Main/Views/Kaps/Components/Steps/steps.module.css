@@ -1,0 +1,275 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.form input {
+    display: flex;
+    width: 100%;
+    height: 44px;
+    background: VAR(--lightGrey);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form input::placeholder {
+    color: #b5b5c3;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.btn {
+    align-self: flex-end;
+}
+
+.redAsterisk {
+    color: red;
+}
+
+.errorMessage {
+    color: red;
+    font-size: 14px;
+    position: absolute;
+    bottom: 0;
+    transform: translateY(150%);
+}
+
+.sectionForm {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+}
+
+.sectionForm input.inputFile {
+    opacity: 0;
+    height: 0;
+    width: 0;
+}
+
+.logoPreview {
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: 8px;
+}
+
+.picturePreview {
+    max-width: 500px;
+    max-height: 500px;
+    border-radius: 8px;
+}
+
+.inputName {
+    font-family: 'Inter', sans-serif;
+    color: var(--black);
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.divInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.inputInfo {
+    color: #b5b5c3;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.inputInfo span {
+    cursor: pointer;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.inputInfo span:hover {
+    color: var(--darkGrey);
+}
+
+.toSub {
+    color: var(--logoBlue)
+}
+
+.editFile {
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    transform: translateX(50%);
+}
+
+.pencilContainer {
+    background-color: transparent;
+    border-radius: 100%;
+    padding: 10px
+}
+
+.pencilContainer:hover {
+    background-color: #a1a5b7;
+}
+
+.imgContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.relative {
+    position: relative;
+}
+
+.containerBtn {
+    display: flex;
+    justify-content: space-between;
+}
+
+.containerBtn.lastStep {
+    justify-content: center;
+}
+
+.checkbox label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.checkbox input {
+    width: 0;
+    height: 0;
+}
+
+.checkbox label::before {
+    border-radius: 6px;
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: var(--lightGrey);
+}
+
+.checkbox.isChecked label::before {
+    background-color: var(--black);
+}
+
+.notAllowed,
+.notAllowed label,
+.notAllowed input {
+    cursor: not-allowed;
+    color: #b5b5c3;
+}
+
+.notAllowed label,
+.notAllowed input {
+    color: #b5b5c3;
+}
+
+.notAllowed.isChecked label::before {
+    background-color: #b5b5c3;
+}
+
+.successMessage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 30px;
+}
+
+.successMessage h4 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.kapCopy {
+    background-color: var(--lightGrey);
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+    border-radius: 6px;
+    width: 100%;
+    padding: 10px 20px;
+}
+
+.kapCopy svg {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.kapCopy p {
+    color: #7e8299;
+}
+
+.facebookTitle {
+    display: flex;
+    justify-content: space-between;
+}
+
+.formContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #F4F4F4;
+    padding: 10px 0px;
+}
+
+.formSelectedContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.formTitleSelectedContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formChampsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.facebookSelect {
+    background-color: #ffffff;
+    border: solid 1px var(--darkGrey);
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.labelChamp {
+    position: absolute;
+    background-color: #ffffff;
+    transform: translate(20px, -50%);
+}
+
+.noFacebookContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.facebook {
+    border-top: solid 1px var(--grey);
+    padding: 20px 0;
+}
+
+.facebookTitle .errorMessage {
+    top: auto;
+    bottom: auto;
+}

@@ -1,0 +1,17 @@
+{{!< main}}
+<div style="padding-top: 30px;text-align: center;">
+    Merci pour votre souscription au pak {{pakName}} !
+</div>
+<div style="padding-top: 30px;text-align: center;">
+    Votre paiement a bien été pris en compte, vous pouvez consulter votre facture sur <a href="{{invoiceUrl}}">ce lien</a>.
+</div>
+
+{{#if regulContacts}}
+<div style="padding-top: 30px;text-align: center;">
+    Votre facture contient également une régularisation des contacts supplémentaires générés.
+</div>
+{{/if}}
+
+<div style="padding-top: 30px;text-align: center;">
+    Rendez-vous sur votre <a href="{{dashboardLink}}">espace Kapflow</a> pour en profiter.
+</div>

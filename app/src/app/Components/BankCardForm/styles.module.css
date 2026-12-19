@@ -1,0 +1,92 @@
+.bankCardForm {
+    padding:20px;
+}
+
+
+.errorMessage {
+    color: red;
+    font-size: 12px;
+    margin: 0;
+    padding-top: 20px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.inputs input {
+    width: 100%;
+}
+
+.btnContainer {
+    margin: 20px auto
+}
+
+.inputs .isRequired {
+    border: solid 1px red;
+    color: red;
+}
+
+.inputs  input.isRequired::placeholder {
+    color: red;
+}
+
+.cardSection {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.cardElements {
+    display: grid;
+    grid-template-areas: 
+        'cardNumber cardNumber'
+        'validityDate cvc';
+    border: #E1E3EA solid 1px;
+    border-radius: 5px;
+}
+
+.cardElements > * {
+    padding: 10px;
+    border: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cardElements > :first-child {
+    grid-area: cardNumber;
+    border-bottom: solid 1px #E1E3EA;
+}
+
+.cardElements > :nth-child(2) {
+    grid-area: validityDate;
+    border-right: solid 1px #E1E3EA;
+}
+
+.cardElements > :nth-child(3) {
+    grid-area: cvc;
+}
+
+.containerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.label {
+    font-size: 12px;
+    color: grey;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.formSubmitBtn {
+    width: 300px;
+}

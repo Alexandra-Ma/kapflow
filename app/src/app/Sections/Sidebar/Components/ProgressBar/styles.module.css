@@ -1,0 +1,16 @@
+.progressContainer {
+    width: 100%;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.progressBar{
+    height: 14px;
+    background-color: #1E1E1E;
+    color: #fff;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 5px;
+}

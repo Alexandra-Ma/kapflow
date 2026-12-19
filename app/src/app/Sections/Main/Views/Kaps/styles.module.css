@@ -1,0 +1,57 @@
+.content {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    border: 1px solid #e6e5e5;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.button {
+    display: flex;
+    justify-content: flex-end;
+    background: #F9F9F9;
+    height: 95px;
+    border-bottom: 2px solid #e1e3ea;
+    align-items: center;
+    padding-right: 40px;
+}
+
+.button button {
+    display: flex;
+    background: #F9F9F9;
+    height: 50px;
+    align-items: center;
+}
+
+.bannersContent {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.containerKap {
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+}
+
+.contentKap {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.pageContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--grey);
+    padding: 10px 0px;
+}
+
+.pageNameContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

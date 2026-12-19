@@ -1,0 +1,14 @@
+.input input {
+
+    height: 41px;
+    border: solid 1px #E1E3EA;
+    box-sizing: border-box;
+    border-radius: 6px;
+    width: 100%;
+    padding-left: 20px;
+}
+
+.input input::placeholder {
+    color: #A1A5B7;
+    font-size: clamp(12px, 1.3vw, 14px);
+}

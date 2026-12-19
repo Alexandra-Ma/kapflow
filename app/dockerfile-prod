@@ -1,0 +1,14 @@
+# Utilisez une image Node.js avec le système d'exploitation Alpine
+FROM node:alpine
+
+# Définir le répertoire de travail
+WORKDIR /app
+
+RUN apk update && \
+    apk upgrade && \
+    apk add --no-cache nodejs npm
+
+COPY package*.json ./
+
+# Lancer le serveur node
+CMD ["sh", "-c", "npm install && npm run build && npm run start"]

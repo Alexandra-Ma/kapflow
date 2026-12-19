@@ -1,0 +1,25 @@
+meta {
+  name: send mail template
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/mail/mail-template
+  body: json
+  auth: bearer
+}
+
+headers {
+  accountid: {{accountid}}
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "template":"new-sub"
+  }
+}

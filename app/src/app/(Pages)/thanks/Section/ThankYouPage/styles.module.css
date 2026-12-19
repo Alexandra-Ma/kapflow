@@ -1,0 +1,6 @@
+.container {
+    height: 100vh;
+    position: relative;
+    background-position: center center;
+    background-size: cover;
+}

@@ -1,0 +1,42 @@
+.containerParam{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.submenu {
+    display:flex;
+    border-bottom: solid 1px #F4F4F4;
+    gap:30px;
+}
+
+.submenu div {
+    padding: 15px 0;
+    cursor: pointer;
+}
+
+.active {
+    border-bottom: solid 2px grey;
+}
+.submenu{
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.flexContainer{
+    display: flex;
+    flex-flow: row wrap;
+    gap: 30px;
+}
+
+.flexContainer > div {
+    flex-grow: 1;
+}
+
+

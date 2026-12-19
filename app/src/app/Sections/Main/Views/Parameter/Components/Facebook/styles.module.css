@@ -1,0 +1,9 @@
+.facebookContainer {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.fbBtnDisconnect {
+    width: 150px;
+}
